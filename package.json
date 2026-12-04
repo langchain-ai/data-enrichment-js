@@ -12,9 +12,9 @@
     "@babel/helpers": "^7.26.10",
     "@istanbuljs/load-nyc-config/js-yaml": "3.15.2",
     "handlebars": "^4.7.10",
-    "**/glob/minimatch": "11.0.1",
-    "**/test-exclude/minimatch": "11.0.1",
-    "**/@typescript-eslint/typescript-estree/minimatch": "11.0.1"
+    "**/glob/minimatch": "11.0.7",
+    "**/test-exclude/minimatch": "11.0.7",
+    "**/@typescript-eslint/typescript-estree/minimatch": "11.0.7"
   },
   "scripts": {
     "build": "tsc",
