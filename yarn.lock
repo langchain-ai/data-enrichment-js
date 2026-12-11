@@ -864,10 +864,10 @@
     p-queue "^9.0.1"
     p-retry "^7.1.1"
 
-"@langchain/langgraph@^1.6.1", "@langchain/langgraph@^1.7.3":
-  version "1.7.5"
-  resolved "https://registry.yarnpkg.com/@langchain/langgraph/-/langgraph-1.7.5.tgz#c27ac95252ba259b981a7ef040c189708d589b7d"
-  integrity sha512-HeT0O1aOrOIUXLEER5uEvb4HjuYhYOfLKr2vid2HR+NjRVsHnhTfF+wZdzARTBYvWmP83xJx6ItQOPFN3KcfuQ==
+"@langchain/langgraph@^1.6.1", "@langchain/langgraph@^1.7.7":
+  version "1.7.7"
+  resolved "https://registry.yarnpkg.com/@langchain/langgraph/-/langgraph-1.7.7.tgz#97d216caf757a3e13633455e4e91d603aaed1a7f"
+  integrity sha512-Ld4LddzssjOSQ5YCccRpToj220fY5OftDa/NRTgZpcJD+8OC5KN3hcy1E5/oZgO9CemH6SHB1Ni5HQGIeX2m1Q==
   dependencies:
     "@langchain/langgraph-checkpoint" "^1.2.3"
     "@langchain/langgraph-sdk" "~1.17.0"
