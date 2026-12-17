@@ -836,10 +836,10 @@
     "@anthropic-ai/sdk" "^1.7.0"
     zod "^4.6.6"
 
-"@langchain/core@^1.4.1":
-  version "1.4.1"
-  resolved "https://registry.yarnpkg.com/@langchain/core/-/core-1.4.1.tgz#4840fda9190cc0255df8c0629507d9a1622e5608"
-  integrity sha512-dHY2boSPhbOrguEcFxhR+uPjI21pKiuLO19Q4Wa5wbAPPa9pGr6vaSXM9iDyRbZfI+coadeH6fMWTMdplgszJg==
+"@langchain/core@^1.5.2":
+  version "1.5.2"
+  resolved "https://registry.yarnpkg.com/@langchain/core/-/core-1.5.2.tgz#9580a9ea4da8675500b61b4eb465a9b6c7e0750d"
+  integrity sha512-qWVSMSnLu/7VQP0vqGCO+rj62LYONOZw1Yhy7pfN7WTOhyx827FSANvexFYQs64Cq8j2dQg8GiGHcBKpnrrB2w==
   dependencies:
     "@cfworker/json-schema" "^4.1.4"
     "@standard-schema/spec" "^1.1.0"

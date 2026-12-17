@@ -30,7 +30,7 @@
   },
   "dependencies": {
     "@langchain/anthropic": "^1.6.5",
-    "@langchain/core": "^1.4.1",
+    "@langchain/core": "^1.5.2",
     "@langchain/langgraph": "^1.7.3",
     "@langchain/tavily": "^1.2.1",
     "langchain": "^1.6.6",
