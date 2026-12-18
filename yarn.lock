@@ -828,10 +828,10 @@
     "@jridgewell/resolve-uri" "^3.1.0"
     "@jridgewell/sourcemap-codec" "^1.4.14"
 
-"@langchain/anthropic@^1.6.5":
-  version "1.6.5"
-  resolved "https://registry.yarnpkg.com/@langchain/anthropic/-/anthropic-1.6.5.tgz#126a538bccb33d5ee94416a412648c0f1e4f30b8"
-  integrity sha512-qB9bMeyRm46TI5ozkS66tPSnLu4Eayv+2R0aB7Uz79jwXZSEFRQ1i0uyov7xtPJW1R3EjbhpT2UuHy4x38pbAA==
+"@langchain/anthropic@^1.6.7":
+  version "1.6.7"
+  resolved "https://registry.yarnpkg.com/@langchain/anthropic/-/anthropic-1.6.7.tgz#b15f33382791f36e70cf976d20b169324a9dd786"
+  integrity sha512-moj3cvXSpoBvCehdSxECKyRERTSKZLoqprrU1R4eXwGvdU1yzvQNsEfMouH1sSg5/BSd3bsZMr5oqxj510IQFw==
   dependencies:
     "@anthropic-ai/sdk" "^1.7.0"
     zod "^4.6.6"
