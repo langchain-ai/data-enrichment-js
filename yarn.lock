@@ -854,7 +854,7 @@
   resolved "https://registry.yarnpkg.com/@langchain/langgraph-checkpoint/-/langgraph-checkpoint-1.2.3.tgz#01e3ca440cd8ab62e3765be312536bf0b4b98e7f"
   integrity sha512-7pjMUAA23SgENm4kyrPACmvjh+hVb/dT9nutYlCWEErhZTPbBZe0KWcuAA62ZU+Xqopu7r/wDNxGjRXCrpYFVA==
 
-"@langchain/langgraph-sdk@~1.18.1":
+"@langchain/langgraph-sdk@~1.18.2":
   version "1.18.3"
   resolved "https://registry.yarnpkg.com/@langchain/langgraph-sdk/-/langgraph-sdk-1.18.3.tgz#5c80d39080fce5bfedd4cb3f215b5a2f6571ef68"
   integrity sha512-os1OPccElTkGqhzzvTHbfo/Xki/IAKzt5jJYl4wSGCEf7oD1Ln26E6oDmFbRtnIqQS7HjM6DR9RwdcgYSCljjA==
@@ -864,13 +864,13 @@
     p-queue "^9.0.1"
     p-retry "^7.1.1"
 
-"@langchain/langgraph@^1.6.1", "@langchain/langgraph@^1.8.0":
-  version "1.8.0"
-  resolved "https://registry.yarnpkg.com/@langchain/langgraph/-/langgraph-1.8.0.tgz#0975580218cff43d21193b6b7a18a496c44d2633"
-  integrity sha512-xjlh+5lmyRktlWQTSEKuaHjoJf8m0TEA+gG9XhjWmAq8X3J8lUQJs1Iy+sbo9t7bFR6gNyfjANIFZh6cNgaw+g==
+"@langchain/langgraph@^1.6.1", "@langchain/langgraph@^1.8.1":
+  version "1.8.1"
+  resolved "https://registry.yarnpkg.com/@langchain/langgraph/-/langgraph-1.8.1.tgz#f364101671a358eb97f44b29934209ce605e5e81"
+  integrity sha512-3gnGpdxztEeVchbu3NWvRGcoZRtCRXQ0En/8XL2kR/H0Hmno+S9OYF2D/+rL2SkTN61ixGk4z+K/XEPlzjGG6A==
   dependencies:
     "@langchain/langgraph-checkpoint" "^1.2.3"
-    "@langchain/langgraph-sdk" "~1.18.1"
+    "@langchain/langgraph-sdk" "~1.18.2"
     "@langchain/protocol" "^0.0.21"
     "@standard-schema/spec" "1.1.0"
 
